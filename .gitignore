@@ -1,55 +1,25 @@
-# Prerequisites
-*.d
-
-# Object files
+# 编译中间产物
 *.o
-*.ko
 *.obj
-*.elf
+*.rc.bak
 
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
+# 可执行文件（编译产物，不入库）
 *.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
+snowlitewin10v1.0.exe
+snowlitewin7v1.0.exe
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# 源码备份（历次改动前的快照）
+snowlite.c.bak*
+*.bak
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# 运行时数据：数据库与附件
+*.db
+*.db-wal
+*.db-shm
+files/
 
-# debug information files
-*.dwo
+# 编辑器/系统
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
