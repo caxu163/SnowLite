@@ -1,0 +1,14 @@
+* text=auto eol=lf
+
+*.c          text eol=lf
+*.h          text eol=lf
+*.md         text eol=lf
+*.html       text eol=lf
+
+*.bat        text eol=crlf
+*.rc         text eol=crlf
+*.manifest   text eol=crlf
+
+*.ico        binary
+*.exe        binary
+*.db         binary
